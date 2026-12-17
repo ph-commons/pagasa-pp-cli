@@ -9,7 +9,7 @@ require (
 	github.com/pelletier/go-toml/v2 v2.4.3
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.1.0
-	golang.org/x/net v0.63.0
+	golang.org/x/net v0.65.0
 	modernc.org/sqlite v1.64.0
 )
 
@@ -36,12 +36,12 @@ require (
 	// above their vulnerable versions (osv flags module presence; govulncheck
 	// reachability = 0 for these REST CLIs). Emitted only when the surf transport
 	// is present, so MVS keeps the floor; tidy drops it for CLIs without surf.
-	golang.org/x/crypto v0.59.0 // indirect
+	golang.org/x/crypto v0.61.0 // indirect
 	// Floor x/sys above the vulnerable v0.31.0. It is pulled only transitively
 	// (modernc.org/sqlite, golang.org/x/net, ...), so MVS needs this explicit
 	// floor; tidy drops it for CLIs that pull no x/sys at all.
-	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 	modernc.org/libc v1.80.1 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
 	modernc.org/memory v1.12.1 // indirect
